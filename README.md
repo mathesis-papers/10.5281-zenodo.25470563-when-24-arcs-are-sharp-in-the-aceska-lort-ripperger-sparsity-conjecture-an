@@ -5,13 +5,15 @@
 We extend the 22-arc solution of Aceska, Lort, Ripperger and Wilcher (6 November 2026, arXiv:2611.10196v1, Lemma 3.1 and Figure 18) of the fourteen-vertex sparsity conjecture of Aceska, Lort and Ripperger (arXiv:2606.16001v3, §4, p. 25) by proving that 24 arcs are optimal within the proposed construction. Wilcher's earlier matrices already attain 22 arcs, and Holter announced this minimum in July. We count disjoint triples of labels to exclude every connected example with fewer than 24 arcs built by a label-preserving weighted sum with directed cycles. For orders above 54 congruent to two modulo four, this construction requires at least two arcs beyond the degree and parity bound.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25470564](https://doi.org/10.5281/zenodo.25470564)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25470563](https://doi.org/10.5281/zenodo.25470563)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [op-alr2606sparse](https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-alr2606sparse?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-alr2606sparse?version=1
+Haobo Ma, Wenlin Zhang (2026). When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound. Mathesis, version 1. https://doi.org/10.5281/zenodo.25470564
 
 ## Statement progress
 
