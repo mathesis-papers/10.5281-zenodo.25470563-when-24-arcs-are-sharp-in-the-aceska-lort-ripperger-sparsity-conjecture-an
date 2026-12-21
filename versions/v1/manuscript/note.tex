@@ -1,0 +1,306 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\newcommand{\notetitle}{When 24 arcs are sharp in the Aceska--Lort--Ripperger sparsity conjecture: an extension of the Aceska--Lort--Ripperger--Wilcher bound}
+\hypersetup{pdftitle={\notetitle},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Difference distance magic oriented graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\notetitle}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\emergencystretch=2em
+We extend the 22-arc solution of Aceska, Lort, Ripperger and Wilcher
+(6 November 2026, arXiv:2611.10196v1, Lemma~3.1 and Figure~18) of the
+fourteen-vertex sparsity conjecture of Aceska, Lort and Ripperger
+(arXiv:2606.16001v3, \S4, p.~25) by proving that 24 arcs are optimal
+within the proposed construction. Wilcher's earlier matrices already attain
+22 arcs, and Holter announced this minimum in July. We count disjoint
+triples of labels to exclude every connected example with fewer than 24
+arcs built by a label-preserving weighted sum with directed cycles.
+For orders above 54 congruent to two modulo four, this construction
+requires at least two arcs beyond the degree and parity bound.
+\end{abstract}
+
+\section{Two minima at order fourteen}
+Aceska, Lort and Ripperger \cite[\S4, p.~25]{posing} ask
+\begin{quote}
+What is the sparsest connected DDMOG with $n$ vertices in terms of edges?
+When observing the DDMOG with 14 vertices in Figure 6, we conjecture that
+it is the sparsest DDMOG with 14 vertices.
+\end{quote}
+Their Figure~6 has 24 edges \cite[Remark~2, p.~9]{posing}. The minimum is
+22. We show why their construction stops at 24, answering part of
+their final question on the same page, \textquotedblleft Which DDMOGs cannot be created
+via a weighted sum of a smaller DDMOG with some cycle(s)?\textquotedblright
+
+We follow Altman et al.~\cite{orig} and \cite[\S1.1]{posing}.
+A difference distance magic oriented graph (DDMOG) is an orientation of
+a finite simple graph admitting a bijection $f$ from its vertices to
+$\{1,\ldots,n\}$, where $n$ is the order, such that
+\[
+ w(v)=\sum_{u\to v}f(u)-\sum_{v\to u}f(u)
+\]
+is constant. Connectivity refers to the underlying graph. The constant is
+zero since each arc cancels in $\sum_v f(v)w(v)$ and labels are positive.
+Every nonisolated vertex has degree at least three \cite[Property~1]{orig}.
+Indeed, balance requires both directions, and one neighbor on each side
+would force equal labels.
+
+Wilcher's January and February matrices \cite{wil} give connected
+22-arc examples. Holter announced the counterexample and parity bound
+on 23 July \cite{hol}. Aceska, Lort, Ripperger and Wilcher
+\cite[pp.~4--5, 13--14, 22]{sharp} give a general bound and a connected
+extremizer. We refine their parity argument to constrain the degrees.
+
+\begin{lemma}\label{par}
+In any DDMOG without isolated vertices on $n\equiv2\pmod4$ vertices,
+the number of arcs is at least $3n/2+1$. At equality exactly two vertices
+have degree four, their labels have opposite parity, and every other
+vertex has degree three.
+\end{lemma}
+\begin{proof}
+Write $m$ for the number of arcs, $d_v$ for the degree of $v$ and
+$e_v=d_v-3\ge0$. Each neighborhood has even label sum, twice its
+incoming sum. Hence
+\[
+ \sum_v e_v=2m-3n,\qquad
+ \sum_v e_v f(v)\equiv -3n(n+1)/2\equiv1\pmod2.
+\]
+The first sum is even and the second forces a positive term in the
+first. If the first is two, a single excess of two would make the second
+even. Two excesses of one must therefore occur at opposite parities.
+\end{proof}
+
+\section{Attaching cycles}
+We use the unshifted weighted sum of Aceska et al.\
+\cite[Definition~5.2 and Theorem~5.3]{base} as in
+\cite[Definition~1.1 and Theorem~1.2]{posing}.
+Keep a DDM labeling $1,\ldots,b$ of a nonempty base. Label a nonempty
+disjoint union of directed cycles of lengths at least three by
+$b+1,\ldots,b+k$, each label once. At each new vertex $x$, the
+predecessor label minus the successor label is a nonzero integer $w_x$.
+Require $|w_x|\le b$. Join $x$ to the base vertex labeled $|w_x|$,
+directing the arc out of $x$ for $w_x>0$ and into $x$ otherwise.
+This balances $x$. We require each base vertex to remain balanced.
+We allow different cycle lengths and isolated base vertices.
+The labeling need only work for the chosen base.
+
+\begin{theorem}\label{main}
+Suppose a connected DDMOG of order $n\equiv2\pmod4$ is obtained by the
+label-preserving weighted sum of a smaller DDMOG and directed cycles
+defined above. If the base has an edge, the sum has at least $3n/2+3$
+arcs. The same bound holds for an edgeless base unless
+$n\in\{6,10,22,26,38,42,54\}$.
+\end{theorem}
+\begin{proof}
+Partition the $k$ cycle vertices by their base neighbor. In each nonempty
+class the labels on the two sides of that neighbor have equal sum, since
+the base was already balanced. Thus the total of the $k$ labels is even,
+each class has at least three members, and each class of size three
+gives a triple $a+c=d$. This last observation also occurs in
+\cite[Corollary~2.9, pp.~11--12]{sharp}.
+
+If there are $t>0$ such triples, their $2t$ addends sum to at least the
+sum of the smallest $2t$ available labels. Their $t$ results sum to at
+most the sum of the largest $t$. Consequently
+\begin{equation}\label{triple}
+ 2tb+t(2t+1)\le t(b+k)-t(t-1)/2,\qquad
+ k\ge b+(5t+1)/2.
+\end{equation}
+Let $i$ be the number of isolated base vertices and $m_0$ the base arc
+count. There are $k$ cycle arcs and $k$ joining arcs. Thus for $m$ arcs
+in the sum,
+\begin{equation}\label{count}
+ 2m-3n=(2m_0-3(b-i))+k-3i\ge k-3i.
+\end{equation}
+
+Suppose the base has an edge and $2m-3n\le4$. Each isolated vertex
+and at least one nonisolated vertex must receive attachments by
+connectivity. Thus $3(i+1)\le k\le3i+4$. Among at least $i+1$ classes,
+all but at most one have size three. If $i>0$, then $t\ge i$ and
+$b\ge i+4$ by the degree bound on nonisolated vertices. Now
+\eqref{triple} gives $k\ge i+4+(5i+1)/2>3i+4$, a contradiction.
+For $i=0$ a triple is impossible since $k\le4$ and $b\ge4$.
+Hence $k=4$. The base has order $n-4\equiv2\pmod4$ without isolates,
+so Lemma~\ref{par} gives $2m_0-3b\ge2$. Equation~\eqref{count}
+then gives $2m-3n\ge6$, again a contradiction.
+
+For an edgeless base all $b$ classes are present and $m=2k$ is even.
+Since $3n/2$ is odd, the only value below the stated bound allowed by
+Lemma~\ref{par} is $3n/2+1$. This forces $k=3b+2$ and $n=4b+2$.
+At least $b-2$ classes are triples. If $b>2$, \eqref{triple} gives
+$3b+2\ge b+(5b-9)/2$, whence $b\le13$. Finally the sum
+$k(2b+k+1)/2=(3b+2)(5b+3)/2$ must be even, which restricts
+$b$ to $1,2\bmod 4$. This gives the listed exceptions.
+\end{proof}
+
+\begin{corollary}
+Among connected fourteen-vertex DDMOGs the minimum arc count is 22.
+Among those formed by the label-preserving weighted sum of a smaller
+DDMOG and directed cycles it is 24. In particular, no connected example
+with 22 or 23 arcs has such a representation.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{main} gives 24 in the restricted class. For attainment use
+Figure~6 of \cite{posing}, with isolated base vertices 1 and 2 and cycles
+\[
+ (3,4,5),\quad(7,6,8),\quad(10,9,11),\quad(12,13,14)
+\]
+in cyclic order. The joining rule gives incoming and outgoing sets
+$\{3,5,12,14\},\{6,8,9,11\}$ at 1 and $\{7,10\},\{4,13\}$ at 2.
+The sums are 34 on each side at 1 and 17 at 2. Every cycle links both
+base vertices, giving connectivity and $12+12=24$ arcs.
+
+Lemma~\ref{par} gives 22 without the restriction. For attainment and a
+second counterexample, take the two orientations in Table~\ref{tab:arcs}.
+The right-hand graph is a transcription of
+\cite[p.~22, Fig.~18]{sharp}. Each column of out-neighbors defines a list of
+distinct arcs with no loop or reversed pair. Summing its row lengths gives 23
+and 22, respectively. For each column the displayed sum equals both the sum
+in that row and the sum of the row labels in which its vertex appears.
+Thus every vertex has weight zero.
+
+For connectivity of \(G_{23}\), the following undirected paths occur in its
+underlying graph and together form a tree on all fourteen vertices:
+\[
+ 1-5-3-4-13-14-6,\quad 3-9,\quad 1-12-7-2,\quad 12-8-11-10.
+\]
+The corresponding paths for \(G_{22}\) are
+\[
+ 1-8-4,\quad 1-5,\quad 1-11-14-10,\quad 11-13-2,\quad
+ 13-9-7,\quad 9-6-3,\quad 6-12.
+\]
+Thus the 22-arc graph attains the unrestricted minimum. This also gives
+22 when disconnected graphs without isolates are allowed. The expression
+$3\cdot14/2+1$ following Question~1.12 in \cite[p.~4]{sharp} evaluates
+to 22, consistent with Table~2 there and Figure~18.
+\end{proof}
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{r@{\quad}lr@{\qquad}lr}
+\toprule
+ & \multicolumn{2}{c}{\(G_{23}\)} & \multicolumn{2}{c}{\(G_{22}\) (Aceska et al.)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Label & Out-neighbors & Common sum & Out-neighbors & Common sum\\
+\midrule
+1 & 5, 12 & 17 & 8, 11 & 19\\
+2 & 5, 11 & 16 & 13 & 13\\
+3 & 9 & 9 & 2, 4 & 6\\
+4 & 3, 13 & 16 & 7, 8 & 15\\
+5 & 3 & 3 & 1, 7 & 8\\
+6 & 4, 10 & 14 & 3, 9 & 12\\
+7 & 2, 12 & 14 & 9 & 9\\
+8 & 1, 11 & 12 & 5 & 5\\
+9 & 1, 2 & 3 & 13 & 13\\
+10 & 4, 13 & 17 & 2, 12 & 14\\
+11 & 10 & 10 & 14 & 14\\
+12 & 8 & 8 & 4, 6 & 10\\
+13 & 14 & 14 & 11 & 11\\
+14 & 6, 7 & 13 & 1, 10 & 11\\
+\bottomrule
+\end{tabular}
+\caption{The two orientations and their common incoming and outgoing label sums.}
+\label{tab:arcs}
+\end{table}
+
+
+\paragraph{Verification.}
+The Lean declaration \texttt{result} in
+\href{https://raw.githubusercontent.com/the-omega-institute/trureturing/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/EdgeLabeling/AceskaLortRippergerSparsest14.lean}{\nolinkurl{AceskaLortRippergerSparsest14.lean}}
+negates the universal 24-arc bound for asymmetric digraphs on
+\texttt{Fin 14} with connected underlying graph and a consecutive labeling
+of common natural weight. Its witness is $G_{23}$ with label $j+1$ on
+index $j$. The two minima use the written bounds and finite checks above.
+
+\section{Three consequences for ornaments}
+For the unshifted weighted sum an ornament is an oriented graph that can
+be attached to a base preserving its DDM labeling. Its nodes are the
+base vertices used for attachment \cite[\S1.2]{posing}.
+
+\begin{corollary}
+If a disjoint union of directed cycles on $k$ vertices attaches to $s\ge1$
+nodes by a label-preserving unshifted weighted sum, then $7k\ge22s+1$.
+If such attachments exist for arbitrarily large base orders with $k,s$
+fixed, then $k\ge4s$.
+\end{corollary}
+\begin{proof}
+For $k\ge4s$ the first bound follows at once. Otherwise at least
+$4s-k$ classes have size three. Since the base order $b$ is at least
+$s$, (1) gives $2k\ge2s+5(4s-k)+1$. It also excludes triples when
+$b\ge k$, giving the second bound as in the argument of
+\cite[Lemma~2.2]{posing} for four equal cycles.
+\end{proof}
+
+\begin{corollary}
+An ornament on $k$ vertices in a label-preserving unshifted weighted sum
+has at least $k$ internal arcs if every new vertex is nonisolated in the
+sum. Equality requires a disjoint union of undirected cycles underneath.
+Every cycle ornament has exactly $k$ internal arcs.
+\end{corollary}
+\begin{proof}
+Each new vertex receives at most one joining arc. Its internal degree is
+therefore at least two. Equality in the degree sum requires degree two
+throughout, and every cycle contributes as many edges as vertices.
+\end{proof}
+
+\begin{corollary}
+An oriented graph with a labeling of total weight zero need not yield
+an ornament by taking any positive number of disjoint copies under the
+unshifted weighted-sum rule.
+\end{corollary}
+\begin{proof}
+For the question following Remark~1 of \cite[p.~5]{posing}, take the two
+arcs $1\to2$ and $4\to3$ on the indicated labels. The weights sum to
+$-2+1-3+4=0$. Every copy has internal degree one everywhere, so even
+after relabeling each vertex has final degree one or two, impossible.
+This argument concerns the single joining arc allowed by the weighted
+sum. The generalized attachments in \cite[Definition~4.1]{sharp} permit
+multiple joining arcs per vertex.
+\end{proof}
+
+\begin{thebibliography}{9}
+\small
+\bibitem{posing} R. Aceska, M. Lort and A. Ripperger,
+\emph{Ornaments and Difference Distance Magic Oriented Graphs},
+\href{https://arxiv.org/abs/2606.16001v3}{arXiv:2606.16001v3} (2026).
+\bibitem{orig} K. Altman, L. Calzado, B. Freyberg, P. Kov\'a\v r,
+E. Lewis, A. Marr, L. Ross and R. Via,
+\emph{Difference distance magic oriented graphs},
+Res. Math. Sci. 11 (2024), 67.
+\href{https://doi.org/10.1007/s40687-024-00482-7}{doi:10.1007/s40687-024-00482-7}.
+\bibitem{wil} Z. Wilcher, DDMOG, order-fourteen adjacency matrices,
+\href{https://github.com/zachwilcher/DDMOG/blob/8eb56b38c522e0e5cd94e519905fe9d62a5cf50d/order_14_ddmog.txt}{20 January}
+and \href{https://github.com/zachwilcher/DDMOG/blob/ceaec8fe24a2cac8739399e8d5792c3783bb0a0d/sparse_order_14_ddmog.txt}{27 February 2026}.
+See also the \href{https://github.com/zachwilcher/DDMOG/blob/7375176f0f1474640a8ee221327cab421347732e/README.md#L86-L89}{11 March parity observation}.
+\bibitem{hol} A. Holter, \href{https://x.com/AdamHoltererer/status/2080341049814270128}{announcement of the 22-edge counterexample}, item 3, 23 July 2026.
+\bibitem{sharp} R. Aceska, M. Lort, A. Ripperger and Z. Wilcher,
+\emph{Questions of minimality for DDMOGs and cycle ornaments},
+\href{https://arxiv.org/abs/2611.10196v1}{arXiv:2611.10196v1} (2026).
+\bibitem{base} R. Aceska, N. Arcila-Maya, J. Carlson, A. Marr,
+M. Parnes, K. Ryan, H. Schuerger and J. F. Vasquez,
+\emph{New Results on Difference Distance Magic Labelings},
+\href{https://arxiv.org/abs/2601.20492v1}{arXiv:2601.20492v1} (2026).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

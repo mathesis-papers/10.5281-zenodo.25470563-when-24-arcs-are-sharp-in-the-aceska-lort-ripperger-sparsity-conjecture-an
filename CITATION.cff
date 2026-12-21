@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-21"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-alr2606sparse?version=1"
+license: "CC-BY-4.0"

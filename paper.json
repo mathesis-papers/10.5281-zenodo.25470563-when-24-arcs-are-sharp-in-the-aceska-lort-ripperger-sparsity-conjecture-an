@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 64937,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "90df8b8ba54e984603d9f836c739d63bad73381cd09bdfc28b575d546a93ae7e",
+      "sha256": "90df8b8ba54e984603d9f836c739d63bad73381cd09bdfc28b575d546a93ae7e"
+    },
+    "source": {
+      "bytes": 8763,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "50c771888a1d2aff536be46b134334133d911cdcf4e5a086d6ff96739103de6e",
+      "sha256": "50c771888a1d2aff536be46b134334133d911cdcf4e5a086d6ff96739103de6e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend the 22-arc solution of Aceska, Lort, Ripperger and Wilcher (6 November 2026, arXiv:2611.10196v1, Lemma 3.1 and Figure 18) of the fourteen-vertex sparsity conjecture of Aceska, Lort and Ripperger (arXiv:2606.16001v3, §4, p. 25) by proving that 24 arcs are optimal within the proposed construction. Wilcher's earlier matrices already attain 22 arcs, and Holter announced this minimum in July. We count disjoint triples of labels to exclude every connected example with fewer than 24 arcs built by a label-preserving weighted sum with directed cycles. For orders above 54 congruent to two modulo four, this construction requires at least two arcs beyond the degree and parity bound.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": null,
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 64937,
+      "sha256": "90df8b8ba54e984603d9f836c739d63bad73381cd09bdfc28b575d546a93ae7e",
+      "url": "/api/v1/collected-papers/op-alr2606sparse/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T03:56:20.232080705Z",
+    "record": "op-alr2606sparse",
+    "repository_name": "10.5281-zenodo.25470563-when-24-arcs-are-sharp-in-the-aceska-lort-ripperger-sparsity-conjecture-an",
+    "source": {
+      "bytes": 8763,
+      "sha256": "50c771888a1d2aff536be46b134334133d911cdcf4e5a086d6ff96739103de6e",
+      "url": "/api/v1/collected-papers/op-alr2606sparse/files/source?version=1"
+    },
+    "title": "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T03:56:20.232080705Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "op-alr2606sparse"
+  }
+}

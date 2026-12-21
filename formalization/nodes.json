@@ -1,0 +1,220 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:op-alr2606sparse:1:s1",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": null,
+      "lineage": "collected:op-alr2606sparse:s1",
+      "macros": {
+        "\\notetitle": "When 24 arcs are sharp in the Aceska--Lort--Ripperger sparsity conjecture: an extension of the Aceska--Lort--Ripperger--Wilcher bound"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "op-alr2606sparse",
+      "scope": "in_scope",
+      "statement": "In any DDMOG without isolated vertices on $n\\equiv2\\pmod4$ vertices,\nthe number of arcs is at least $3n/2+1$. At equality exactly two vertices\nhave degree four, their labels have opposite parity, and every other\nvertex has degree three.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound",
+      "toolchain": null,
+      "version": 1,
+      "work": "op-alr2606sparse"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:op-alr2606sparse:1:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": null,
+      "lineage": "collected:op-alr2606sparse:s2",
+      "macros": {
+        "\\notetitle": "When 24 arcs are sharp in the Aceska--Lort--Ripperger sparsity conjecture: an extension of the Aceska--Lort--Ripperger--Wilcher bound"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "op-alr2606sparse",
+      "scope": "in_scope",
+      "statement": "Suppose a connected DDMOG of order $n\\equiv2\\pmod4$ is obtained by the\nlabel-preserving weighted sum of a smaller DDMOG and directed cycles\ndefined above. If the base has an edge, the sum has at least $3n/2+3$\narcs. The same bound holds for an edgeless base unless\n$n\\in\\{6,10,22,26,38,42,54\\}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound",
+      "toolchain": null,
+      "version": 1,
+      "work": "op-alr2606sparse"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:op-alr2606sparse:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:op-alr2606sparse:s3",
+      "macros": {
+        "\\notetitle": "When 24 arcs are sharp in the Aceska--Lort--Ripperger sparsity conjecture: an extension of the Aceska--Lort--Ripperger--Wilcher bound"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "op-alr2606sparse",
+      "scope": "in_scope",
+      "statement": "Among connected fourteen-vertex DDMOGs the minimum arc count is 22.\nAmong those formed by the label-preserving weighted sum of a smaller\nDDMOG and directed cycles it is 24. In particular, no connected example\nwith 22 or 23 arcs has such a representation.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound",
+      "toolchain": null,
+      "version": 1,
+      "work": "op-alr2606sparse"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:op-alr2606sparse:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:op-alr2606sparse:s4",
+      "macros": {
+        "\\notetitle": "When 24 arcs are sharp in the Aceska--Lort--Ripperger sparsity conjecture: an extension of the Aceska--Lort--Ripperger--Wilcher bound"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "op-alr2606sparse",
+      "scope": "in_scope",
+      "statement": "If a disjoint union of directed cycles on $k$ vertices attaches to $s\\ge1$\nnodes by a label-preserving unshifted weighted sum, then $7k\\ge22s+1$.\nIf such attachments exist for arbitrarily large base orders with $k,s$\nfixed, then $k\\ge4s$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound",
+      "toolchain": null,
+      "version": 1,
+      "work": "op-alr2606sparse"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:op-alr2606sparse:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:op-alr2606sparse:s5",
+      "macros": {
+        "\\notetitle": "When 24 arcs are sharp in the Aceska--Lort--Ripperger sparsity conjecture: an extension of the Aceska--Lort--Ripperger--Wilcher bound"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "op-alr2606sparse",
+      "scope": "in_scope",
+      "statement": "An ornament on $k$ vertices in a label-preserving unshifted weighted sum\nhas at least $k$ internal arcs if every new vertex is nonisolated in the\nsum. Equality requires a disjoint union of undirected cycles underneath.\nEvery cycle ornament has exactly $k$ internal arcs.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound",
+      "toolchain": null,
+      "version": 1,
+      "work": "op-alr2606sparse"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:op-alr2606sparse:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": null,
+      "lineage": "collected:op-alr2606sparse:s6",
+      "macros": {
+        "\\notetitle": "When 24 arcs are sharp in the Aceska--Lort--Ripperger sparsity conjecture: an extension of the Aceska--Lort--Ripperger--Wilcher bound"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "op-alr2606sparse",
+      "scope": "in_scope",
+      "statement": "An oriented graph with a labeling of total weight zero need not yield\nan ornament by taking any positive number of disjoint copies under the\nunshifted weighted-sum rule.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound",
+      "toolchain": null,
+      "version": 1,
+      "work": "op-alr2606sparse"
+    }
+  ]
+}

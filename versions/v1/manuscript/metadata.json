@@ -1,0 +1,23 @@
+{
+  "id": "op-alr2606sparse",
+  "revision": 1,
+  "problem_ids": [
+    "op-alr2606sparse"
+  ],
+  "topic": "Minimum number of arcs in a connected fourteen-vertex difference distance magic oriented graph",
+  "title": "When 24 arcs are sharp in the Aceska–Lort–Ripperger sparsity conjecture: an extension of the Aceska–Lort–Ripperger–Wilcher bound",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend the 22-arc solution of Aceska, Lort, Ripperger and Wilcher (6 November 2026, arXiv:2611.10196v1, Lemma 3.1 and Figure 18) of the fourteen-vertex sparsity conjecture of Aceska, Lort and Ripperger (arXiv:2606.16001v3, §4, p. 25) by proving that 24 arcs are optimal within the proposed construction. Wilcher's earlier matrices already attain 22 arcs, and Holter announced this minimum in July. We count disjoint triples of labels to exclude every connected example with fewer than 24 arcs built by a label-preserving weighted sum with directed cycles. For orders above 54 congruent to two modulo four, this construction requires at least two arcs beyond the degree and parity bound.",
+  "summary": "Wilcher’s examples and the parity bound of Aceska, Lort, Ripperger and Wilcher give the unrestricted connected minimum of 22 arcs at order fourteen. We prove that 24 is sharp for label-preserving unshifted weighted sums with directed cycles. The Lean declaration result refutes the unrestricted 24-arc bound with a 23-arc example.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://raw.githubusercontent.com/the-omega-institute/trureturing/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/EdgeLabeling/AceskaLortRippergerSparsest14.lean"
+}
